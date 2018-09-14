@@ -1,4 +1,5 @@
-`import numpy as np
+```python 
+import numpy as np
 import matplotlib.pyplot as plt
 from nudetect import Leakage
 
@@ -24,4 +25,5 @@ plot_leak_maps()
 plot_leak_hists()
 
 plot_line_current()
-plot_line_outliers()`
+plot_line_outliers()
+```
